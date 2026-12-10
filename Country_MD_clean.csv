@@ -1,0 +1,264 @@
+CountryId,CountryCode,Description,Pays,UE,Categorie,ZoneUE
+1,AD,Andorra,Andorra,False,Pays,Hors UE
+2,AE,United Arab Emirates,United Arab Emirates,False,Pays,Hors UE
+3,AF,Afghanistan,Afghanistan,False,Pays,Hors UE
+4,AG,Antigua,Antigua,False,Pays,Hors UE
+5,AI,Anguilla,Anguilla,False,Pays,Hors UE
+6,AL,Albania,Albania,False,Pays,Hors UE
+7,AM,Armenia,Armenia,False,Pays,Hors UE
+8,AN,Netherlands Antilles,Netherlands Antilles,False,Pays,Hors UE
+9,AO,Angola,Angola,False,Pays,Hors UE
+10,AQ,Antarctica,Antarctica,False,Pays,Hors UE
+11,AR,Argentina,Argentina,False,Pays,Hors UE
+12,AS,American Samoa,American Samoa,False,Pays,Hors UE
+13,AT,Austria,Austria,True,Pays,UE certaine
+14,AU,Australia,Australia,False,Pays,Hors UE
+15,AW,Aruba,Aruba,False,Pays,Hors UE
+16,AX,Aland Islands,Aland Islands,False,Pays,Hors UE
+17,AZ,Azerbaijan,Azerbaijan,False,Pays,Hors UE
+18,BA,Bosnia-Herzegovina,Bosnia-Herzegovina,False,Pays,Hors UE
+19,BB,Barbados,Barbados,False,Pays,Hors UE
+20,BD,Bangladesh,Bangladesh,False,Pays,Hors UE
+21,BE,Belgium,Belgium,True,Pays,UE certaine
+22,BF,Burkina Faso,Burkina Faso,False,Pays,Hors UE
+23,BG,Bulgaria,Bulgaria,True,Pays,UE certaine
+24,BH,Bahrain,Bahrain,False,Pays,Hors UE
+25,BI,Burundi,Burundi,False,Pays,Hors UE
+26,BJ,Benin,Benin,False,Pays,Hors UE
+27,BL,Saint-Barthélemy,Saint-Barthélemy,False,Pays,Hors UE
+28,BM,Bermuda,Bermuda,False,Pays,Hors UE
+29,BN,Brunei,Brunei,False,Pays,Hors UE
+30,BO,Bolivia,Bolivia,False,Pays,Hors UE
+31,BQ,Bonaire,Bonaire,False,Pays,Hors UE
+32,BR,Brazil,Brazil,False,Pays,Hors UE
+33,BS,Bahamas,Bahamas,False,Pays,Hors UE
+34,BT,Bhutan,Bhutan,False,Pays,Hors UE
+35,BV,Bouvet Island,Bouvet Island,False,Pays,Hors UE
+36,BW,Botswana,Botswana,False,Pays,Hors UE
+37,BY,Bylorussia,Bylorussia,False,Pays,Hors UE
+38,BZ,Belize,Belize,False,Pays,Hors UE
+39,CA,Canada,Canada,False,Pays,Hors UE
+40,CC,Cocos (Keeling) Islands,Cocos (Keeling) Islands,False,Pays,Hors UE
+41,CD,Democratic Republic of Congo,Democratic Republic of Congo,False,Pays,Hors UE
+42,CF,Central African Republic,Central African Republic,False,Pays,Hors UE
+43,CG,Congo,Congo,False,Pays,Hors UE
+44,CH,Switzerland,Switzerland,False,Pays,Hors UE
+45,CI,Ivory Coast,Ivory Coast,False,Pays,Hors UE
+46,CK,Cook Islands,Cook Islands,False,Pays,Hors UE
+47,CL,Chile,Chile,False,Pays,Hors UE
+48,CM,Cameroon,Cameroon,False,Pays,Hors UE
+49,CN,China,China,False,Pays,Hors UE
+50,CO,Colombia,Colombia,False,Pays,Hors UE
+51,CR,Costa Rica,Costa Rica,False,Pays,Hors UE
+52,CU,Cuba,Cuba,False,Pays,Hors UE
+53,CV,Cape Verde Islands,Cape Verde Islands,False,Pays,Hors UE
+54,CW,Curacao,Curacao,False,Pays,Hors UE
+55,CX,Christmas Island,Christmas Island,False,Pays,Hors UE
+56,CY,Cyprus,Cyprus,True,Pays,UE certaine
+57,CZ,Czech Republic,Czech Republic,True,Pays,UE certaine
+58,DE,Germany,Germany,True,Pays,UE certaine
+59,DJ,Djibouti,Djibouti,False,Pays,Hors UE
+60,DK,Denmark,Denmark,True,Pays,UE certaine
+61,DM,Dominica,Dominica,False,Pays,Hors UE
+62,DO,Dominican Republic,Dominican Republic,False,Pays,Hors UE
+63,DZ,Algeria,Algeria,False,Pays,Hors UE
+64,EC,Ecuador,Ecuador,False,Pays,Hors UE
+65,EE,Estonia,Estonia,True,Pays,UE certaine
+66,EG,Egypt,Egypt,False,Pays,Hors UE
+67,EH,Western Sahara,Western Sahara,False,Pays,Hors UE
+68,ER,Eritrea,Eritrea,False,Pays,Hors UE
+69,ES,Spain,Spain,True,Pays,UE certaine
+70,ET,Ethiopia,Ethiopia,False,Pays,Hors UE
+71,EU,Europe,Europe,False,Région,UE probable (Europe)
+72,FI,Finland,Finland,True,Pays,UE certaine
+73,FJ,Fiji,Fiji,False,Pays,Hors UE
+74,FK,Falkland Islands,Falkland Islands,False,Pays,Hors UE
+75,FM,Micronesia,Micronesia,False,Pays,Hors UE
+76,FO,Faeroe Islands,Faeroe Islands,False,Pays,Hors UE
+77,FR,France,France,True,Pays,UE certaine
+78,GA,Gabon,Gabon,False,Pays,Hors UE
+79,GB,United Kingdom,United Kingdom,False,Pays,Hors UE
+80,GD,Grenada,Grenada,False,Pays,Hors UE
+81,GE,Georgia,Georgia,False,Pays,Hors UE
+82,GF,French Guiana,French Guiana,False,Pays,Hors UE
+83,GG,Guernsey,Guernsey,False,Pays,Hors UE
+84,GH,Ghana,Ghana,False,Pays,Hors UE
+85,GI,Gibralta,Gibralta,False,Pays,Hors UE
+86,GL,Greenland,Greenland,False,Pays,Hors UE
+87,GM,Gambia,Gambia,False,Pays,Hors UE
+88,GN,Guinea,Guinea,False,Pays,Hors UE
+89,GP,Guadaloupe,Guadaloupe,False,Pays,Hors UE
+90,GQ,Equatorial Guinea,Equatorial Guinea,False,Pays,Hors UE
+91,GR,Greece,Greece,True,Pays,UE certaine
+92,GS,South Georgia and the South Sandwich Islands,South Georgia and the South Sandwich Islands,False,Pays,Hors UE
+93,GT,Guatemala,Guatemala,False,Pays,Hors UE
+94,GU,Guam,Guam,False,Pays,Hors UE
+95,GW,Guinea-Bissau (Port Guinea),Guinea-Bissau (Port Guinea),False,Pays,Hors UE
+96,GY,Guyana,Guyana,False,Pays,Hors UE
+97,HK,Hong Kong,Hong Kong,False,Pays,Hors UE
+98,HM,Heard Island and Mcdonald Islands,Heard Island and Mcdonald Islands,False,Pays,Hors UE
+99,HN,Honduras,Honduras,False,Pays,Hors UE
+100,HR,Croatia,Croatia,True,Pays,UE certaine
+101,HT,Haiti,Haiti,False,Pays,Hors UE
+102,HU,Hungary,Hungary,True,Pays,UE certaine
+103,ID,Indonesia,Indonesia,False,Pays,Hors UE
+104,IE,Ireland,Ireland,True,Pays,UE certaine
+105,IL,Israel,Israel,False,Pays,Hors UE
+106,IM,Isle of Man,Isle of Man,False,Pays,Hors UE
+107,IN,India,India,False,Pays,Hors UE
+108,IO,British Indian Ocean Territory,British Indian Ocean Territory,False,Pays,Hors UE
+109,IQ,Iraq,Iraq,False,Pays,Hors UE
+110,IR,Iran,Iran,False,Pays,Hors UE
+111,IS,Iceland,Iceland,False,Pays,Hors UE
+112,IT,Italy,Italy,True,Pays,UE certaine
+113,JE,Jersey,Jersey,False,Pays,Hors UE
+114,JM,Jamaica,Jamaica,False,Pays,Hors UE
+115,JO,Jordan,Jordan,False,Pays,Hors UE
+116,JP,Japan,Japan,False,Pays,Hors UE
+117,KE,Kenya,Kenya,False,Pays,Hors UE
+118,KG,Kirzigia,Kirzigia,False,Pays,Hors UE
+119,KH,Cambodia,Cambodia,False,Pays,Hors UE
+120,KI,Kiribati and Tuvulu,Kiribati and Tuvulu,False,Pays,Hors UE
+121,KM,Comoros,Comoros,False,Pays,Hors UE
+122,KN,St. Christopher-Nevis,St. Christopher-Nevis,False,Pays,Hors UE
+123,KP,"Korea, Democratic People's Republic","Korea, Democratic People's Republic",False,Pays,Hors UE
+124,KR,"Korea, Republic of","Korea, Republic of",False,Pays,Hors UE
+125,KW,Kuwait,Kuwait,False,Pays,Hors UE
+126,KY,Cayman Islands,Cayman Islands,False,Pays,Hors UE
+127,KZ,Kazakhstan,Kazakhstan,False,Pays,Hors UE
+128,LA,Laos,Laos,False,Pays,Hors UE
+129,LB,Lebanon,Lebanon,False,Pays,Hors UE
+130,LC,St. Lucia,St. Lucia,False,Pays,Hors UE
+131,LI,Liechtenstein,Liechtenstein,False,Pays,Hors UE
+132,LK,Sri Lanka,Sri Lanka,False,Pays,Hors UE
+133,LR,Liberia,Liberia,False,Pays,Hors UE
+134,LS,Lesotho,Lesotho,False,Pays,Hors UE
+135,LT,Lithuania,Lithuania,True,Pays,UE certaine
+136,LU,Luxembourg,Luxembourg,True,Pays,UE certaine
+137,LV,Latvia,Latvia,True,Pays,UE certaine
+138,LY,Libyan Arab Republic,Libyan Arab Republic,False,Pays,Hors UE
+139,MA,Morocco,Morocco,False,Pays,Hors UE
+140,MC,Monaco,Monaco,False,Pays,Hors UE
+141,MD,Moldavia,Moldavia,False,Pays,Hors UE
+142,ME,Montenegro,Montenegro,False,Pays,Hors UE
+143,MF,Saint-Martin (French part),Saint-Martin (French part),False,Pays,Hors UE
+144,MG,Madagascar,Madagascar,False,Pays,Hors UE
+145,MH,Marshall Islands,Marshall Islands,False,Pays,Hors UE
+146,MK,Macedonia,Macedonia,False,Pays,Hors UE
+147,ML,Mali,Mali,False,Pays,Hors UE
+148,MM,Myanmar,Myanmar,False,Pays,Hors UE
+149,MN,Mongolia,Mongolia,False,Pays,Hors UE
+150,MO,Macau,Macau,False,Pays,Hors UE
+151,MP,Northern Mariana Islands,Northern Mariana Islands,False,Pays,Hors UE
+152,MQ,Martinique,Martinique,False,Pays,Hors UE
+153,MR,Mauritania,Mauritania,False,Pays,Hors UE
+154,MS,Montserrat,Montserrat,False,Pays,Hors UE
+155,MT,Malta,Malta,True,Pays,UE certaine
+156,MU,Mauritius,Mauritius,False,Pays,Hors UE
+157,MV,Maldives,Maldives,False,Pays,Hors UE
+158,MW,Malawi,Malawi,False,Pays,Hors UE
+159,MX,Mexico,Mexico,False,Pays,Hors UE
+160,MY,Malaysia,Malaysia,False,Pays,Hors UE
+161,MZ,Mozambique,Mozambique,False,Pays,Hors UE
+162,NA,Namibia (South West Africa),Namibia (South West Africa),False,Pays,Hors UE
+163,NC,New Caledonia,New Caledonia,False,Pays,Hors UE
+164,NE,Niger,Niger,False,Pays,Hors UE
+165,NF,Norfolk Island,Norfolk Island,False,Pays,Hors UE
+166,NG,Nigeria,Nigeria,False,Pays,Hors UE
+167,NI,Nicaragua,Nicaragua,False,Pays,Hors UE
+168,NL,Netherlands,Netherlands,True,Pays,UE certaine
+169,NO,Norway,Norway,False,Pays,Hors UE
+170,NP,Nepal,Nepal,False,Pays,Hors UE
+171,NR,Nauru,Nauru,False,Pays,Hors UE
+172,NU,Niue,Niue,False,Pays,Hors UE
+173,NZ,New Zealand,New Zealand,False,Pays,Hors UE
+174,OM,Oman,Oman,False,Pays,Hors UE
+175,OP,Optional,Optional,False,Non décidé,Inconnue (Optional)
+176,PA,Panama,Panama,False,Pays,Hors UE
+177,PE,Peru,Peru,False,Pays,Hors UE
+178,PF,French Polynesia,French Polynesia,False,Pays,Hors UE
+179,PG,Papua New Guinea,Papua New Guinea,False,Pays,Hors UE
+180,PH,Philippines,Philippines,False,Pays,Hors UE
+181,PK,Pakistan,Pakistan,False,Pays,Hors UE
+182,PL,Poland,Poland,True,Pays,UE certaine
+183,PM,St. Pierre and Miquelon,St. Pierre and Miquelon,False,Pays,Hors UE
+184,PN,Pitcairn,Pitcairn,False,Pays,Hors UE
+185,PR,Puerto Rico,Puerto Rico,False,Pays,Hors UE
+186,PS,Palestine,Palestine,False,Pays,Hors UE
+187,PT,Portugal,Portugal,True,Pays,UE certaine
+188,PW,Palau,Palau,False,Pays,Hors UE
+189,PY,Paraguay,Paraguay,False,Pays,Hors UE
+190,QA,Qatar,Qatar,False,Pays,Hors UE
+191,RE,Reunion,Reunion,False,Pays,Hors UE
+192,RO,Romania,Romania,True,Pays,UE certaine
+193,RS,Serbia,Serbia,False,Pays,Hors UE
+194,RU,Russia,Russia,False,Pays,Hors UE
+195,RW,Rwanda,Rwanda,False,Pays,Hors UE
+196,SA,Saudi Arabia,Saudi Arabia,False,Pays,Hors UE
+197,SB,Solomon Islands,Solomon Islands,False,Pays,Hors UE
+198,SC,Seychelles,Seychelles,False,Pays,Hors UE
+199,SD,Sudan,Sudan,False,Pays,Hors UE
+200,SE,Sweden,Sweden,True,Pays,UE certaine
+201,SG,Singapore,Singapore,False,Pays,Hors UE
+202,SH,St. Helena,St. Helena,False,Pays,Hors UE
+203,SI,Slovenia,Slovenia,True,Pays,UE certaine
+204,SJ,Svalbard and Jan Mayen Islands,Svalbard and Jan Mayen Islands,False,Pays,Hors UE
+205,SK,Slovakia,Slovakia,True,Pays,UE certaine
+206,SL,Sierra Leone,Sierra Leone,False,Pays,Hors UE
+207,SM,San Marino,San Marino,False,Pays,Hors UE
+208,SN,Senegal,Senegal,False,Pays,Hors UE
+209,SO,Somalia,Somalia,False,Pays,Hors UE
+210,SR,Surinam,Surinam,False,Pays,Hors UE
+211,SS,South Sudan,South Sudan,False,Pays,Hors UE
+212,ST,Sao Tome and Principle,Sao Tome and Principle,False,Pays,Hors UE
+213,SU,Soviet Union,Soviet Union,False,Pays,Hors UE
+214,SV,El Salvador,El Salvador,False,Pays,Hors UE
+215,SY,Syrian Arab Republic,Syrian Arab Republic,False,Pays,Hors UE
+216,SZ,Swaziland,Swaziland,False,Pays,Hors UE
+217,TC,Turks and Caicos Islands,Turks and Caicos Islands,False,Pays,Hors UE
+218,TD,Chad,Chad,False,Pays,Hors UE
+219,TF,French Southern Territories,French Southern Territories,False,Pays,Hors UE
+220,TG,Togo,Togo,False,Pays,Hors UE
+221,TH,Thailand,Thailand,False,Pays,Hors UE
+222,TJ,Tadzhistan,Tadzhistan,False,Pays,Hors UE
+223,TK,Tokelau,Tokelau,False,Pays,Hors UE
+224,TL,East Timor,East Timor,False,Pays,Hors UE
+225,TM,Turkmenistan,Turkmenistan,False,Pays,Hors UE
+226,TN,Tunisia,Tunisia,False,Pays,Hors UE
+227,TO,Tonga,Tonga,False,Pays,Hors UE
+228,TR,Turkey,Turkey,False,Pays,Hors UE
+229,TT,Trinidad and Tobago,Trinidad and Tobago,False,Pays,Hors UE
+230,TV,Tuvalu,Tuvalu,False,Pays,Hors UE
+231,TW,Taiwan,Taiwan,False,Pays,Hors UE
+232,TZ,Tanzania,Tanzania,False,Pays,Hors UE
+233,UA,Ukraine,Ukraine,False,Pays,Hors UE
+234,UG,Uganda,Uganda,False,Pays,Hors UE
+235,UM,United States Minor Outlying Islands,United States Minor Outlying Islands,False,Pays,Hors UE
+236,US,United States of America,United States of America,False,Pays,Hors UE
+237,UY,Uruguay,Uruguay,False,Pays,Hors UE
+238,UZ,Uzbekistan,Uzbekistan,False,Pays,Hors UE
+239,VA,Vatican State,Vatican State,False,Pays,Hors UE
+240,VC,St. Vincent,St. Vincent,False,Pays,Hors UE
+241,VE,Venezuala,Venezuala,False,Pays,Hors UE
+242,VG,British Virgin Islands,British Virgin Islands,False,Pays,Hors UE
+243,VI,U. S. Virgin Islands,U. S. Virgin Islands,False,Pays,Hors UE
+244,VN,Vietnam,Vietnam,False,Pays,Hors UE
+245,VU,Vanuatu,Vanuatu,False,Pays,Hors UE
+246,WAF,West-Africa,West-Africa,False,Région,Hors UE
+247,WF,Wallis and Futuna Islands,Wallis and Futuna Islands,False,Pays,Hors UE
+248,WS,Western Samoa,Western Samoa,False,Pays,Hors UE
+249,YE,Republic of Yemen,Republic of Yemen,False,Pays,Hors UE
+250,YT,Mayotte,Mayotte,False,Pays,Hors UE
+251,ZA,South Africa,South Africa,False,Pays,Hors UE
+252,ZM,Zambia,Zambia,False,Pays,Hors UE
+253,ZR,Zaire,Democratic Republic of Congo,False,Pays,Hors UE
+254,ZW,Zimbabwe,Zimbabwe,False,Pays,Hors UE
+255,ZZ,Optional,Optional,False,Non décidé,Inconnue (Optional)
+256,QM,Africa,Africa,False,Région,Hors UE
+257,XG,South America,South America,False,Région,Hors UE
+258,OA,Other Asia,Other Asia,False,Région,Hors UE
+259,XN,North America,North America,False,Région,Hors UE
+260,XK,Kosovo,Kosovo,False,Pays,Hors UE
+261,SX,Sint Maarten,Sint Maarten,False,Pays,Hors UE
+262,XI,Northern Ireland,Northern Ireland,False,Pays,Hors UE
+263,UK,United Kingdom,United Kingdom,False,Pays,Hors UE

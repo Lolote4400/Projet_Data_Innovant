@@ -1,0 +1,374 @@
+CostTypeId,CostTypeCode,Name,Famille,CoteVente,VraiCout
+1,ARANSTF,Arrangements Fees (STF),Autre coût,False,True
+2,BANKDIS,Bank fees - Discount,Autre coût,False,True
+3,BANKOTH,Bank Fees - Trading operations,Autre coût,False,True
+4,BKADVIS,Bank Advising Fees (STF),Autre coût,False,True
+5,BKDCSTF2,Bk Fees-Discount(STF):Single/First Int,Autre coût,False,True
+6,BKDRSTF,Bk Fees-Discount(STF):Subseq Int Reset,Autre coût,False,True
+7,BKISSTF,Bank Fees - LC Issuance (STF),Autre coût,False,True
+8,BKNEGO,Bank Fees Negotiation (STF),Autre coût,False,True
+9,BKOTSTF,Bank Fees - Others (STF),Autre coût,False,True
+10,BKSBSTF,Bank Fees - LC Standby (STF),Autre coût,False,True
+11,INSRISK,Country risk insurance,Autre coût,False,True
+12,INTEREST,Net interest (LOI),Autre coût,False,True
+13,INTLP,Interests Late Payment,Autre coût,False,True
+14,INTRSTF,Interest Income on Deposit (STF),Autre coût,False,True
+15,MISCELAN,Miscellaneous charges,Autre coût,False,True
+16,PURCDIS,Purchase discount,Autre coût,False,True
+17,ROUNDING,Rounding on invoicing amounts,Autre coût,False,True
+18,SHAREB,Profit Share to be Paid  (STF),Autre coût,False,True
+19,SHARES,Profit Share to be Received (STF),Autre coût,False,True
+20,CASHIN,Cash In,Hors coûts,False,False
+21,CASHOUT,Cash Out,Hors coûts,False,False
+22,FXREAL,FX settlement,Hors coûts,False,False
+23,INCCASH,Income - Goods,Hors coûts,False,False
+24,MTMFX,MTM - Open - Forex,Hors coûts,False,False
+25,PRCGOOD,Purchase - Goods,Hors coûts,False,False
+26,REALSWAP,Results - Forex Swap,Autre coût,False,True
+27,WOGAIN,Results - Wash Out Gain,Autre coût,False,True
+28,WOLOSS,Results - Wash Out Loss,Autre coût,False,True
+29,TAKEON,Take on balances,Hors coûts,False,False
+30,BLRENT,Third Party BL Rental (STF),Autre coût,False,True
+31,AGENSTF,Agency Commissions (STF),Autre coût,False,True
+32,BANKFEE,Bank fees - Others,Autre coût,False,True
+34,CMFEES,Other litigation fees,Autre coût,False,True
+35,DEMURALD,Demurrage at Loading,Surestaries,False,True
+36,DEMURDIS,Demurrage at Discharge,Surestaries,False,True
+37,DESPADIS,Despatch at Discharge,Autre coût,False,True
+38,DESPALD,Despatch at Loading,Autre coût,False,True
+39,DOCFEE,Document Fee,Autre coût,False,True
+40,LCBKSTF,Credit letters - Bank Fees (STF),Autre coût,False,True
+41,PORTAD,Cost for Additional Port,Autre coût,False,True
+42,QUALITY,Costing- Quality claim,Autre coût,False,True
+43,WHTREC,Withholding Taxes Recoverable,Autre coût,False,True
+44,SALEDIS,Sale Adjustments,Autre coût,False,True
+45,LEGALIZA,Cost of legalization documents,Autre coût,False,True
+49,BADDEBTS,Bad debts - accruals,Autre coût,False,True
+50,LOSSRECEIV,Loss on receivables,Autre coût,False,True
+51,PPMPURC,Prepayment on Purchase,Autre coût,False,True
+52,PPMSALE,Prepayment on Sale,Autre coût,False,True
+53,ADCOM,Adcom freight,Fret,False,True
+54,AGENTFEE,Agency Fees,Autre coût,False,True
+55,ALLOWANC,Costing - Allowances,Autre coût,False,True
+56,ANALYSIS,Analysis Charges,Contrôle qualité,False,True
+57,ARBITRAT,Costing - Fees Arbitration,Autre coût,False,True
+58,BAGGING,Bagging Costs,Emballage,False,True
+59,BANKLCI,Bank fees - Credit letter Interco,Autre coût,False,True
+60,CARRYING,Carrying charges,Autre coût,False,True
+61,CMOTHER,Commercial margin Other,Autre coût,False,True
+62,COCFM,Certificate of Conformity,Autre coût,False,True
+63,COMMASIA,Commission to LD Asia,Hors coûts,False,False
+64,COMMBROK,Brokerage,Autre coût,False,True
+65,COMMFRET,Commission - freight,Autre coût,False,True
+66,CSPREDP,Cash Prepayment Discount Paid,Autre coût,False,True
+67,CUSTEXP,Export Tax,Autre coût,False,True
+68,CUSTIMP,Costing - Customs & tax - Import tax,Autre coût,False,True
+69,DEADFRET,Deadfreight,Fret,False,True
+70,DEDINSIN,Deductable Insurance Inventory,Autre coût,False,True
+71,DEDINSVE,Deductable Insurance Vessel,Autre coût,False,True
+72,DEMURRR,Demurrage - reversible,Surestaries,False,True
+73,DESPARR,Despatch reversible,Autre coût,False,True
+74,DETENT,Detention Charges,Autre coût,False,True
+75,DEVIATIO,Deviation,Autre coût,False,True
+76,DISDISC,Discharge rate discount,Autre coût,False,True
+77,EMPTYBAG,Empty Bags,Emballage,False,True
+78,EXTFEE,Contract extension fee,Autre coût,False,True
+79,FEELITI,FEE-LITIGATION,Autre coût,False,True
+80,FREIBULK,Freight maritime bulk,Fret,False,True
+81,FREICONT,Freight maritime containers,Fret,False,True
+82,FREICOPM,Freight Container Premium,Fret,False,True
+83,FUMIGATI,Fumigation,Fumigation,False,True
+84,FUMIREC,Fumigation Recirculation,Fumigation,False,True
+85,FXCLI,FX reported to a CLI account,Autre coût,False,True
+86,FXREALP,Forex - Settlement - Purchase,Hors coûts,False,False
+87,HANDLFEE,Handling charges,Autre coût,False,True
+88,INSCLAIM,Insurances - claim,Autre coût,False,True
+89,INSCLAST,Insurance Claim Storage,Autre coût,False,True
+90,INSCONT,Contingency Insurance,Autre coût,False,True
+91,INSINV,Insurance inventories,Autre coût,False,True
+92,INSPEC,Inspection Fee,Contrôle qualité,False,True
+93,INSVESSL,Insurance Vessel,Autre coût,False,True
+94,INVVAR,Inventories - stocks movements (in/out),Autre coût,False,True
+95,ISOLCHRG,Isolation Charges,Autre coût,False,True
+96,LAM,Lamination,Emballage,False,True
+97,LAWFEE,Costing - Fees Others,Autre coût,False,True
+98,LCBANKFE,LC bank fee,Autre coût,False,True
+99,LEGAL,Legal adv service oth fields of law,Autre coût,False,True
+100,LOADCHRG,Loading charges,Autre coût,False,True
+101,MTMCASH,MTM - Open - Cash - Purchases,Hors coûts,False,False
+102,MTMINVE,MTM - Inventories (stock),Hors coûts,False,False
+103,PENALTY,Penalty,Autre coût,False,True
+104,PORTDA,Disbursement account,Autre coût,False,True
+105,QUALADJ,Quality Adjustment,Autre coût,False,True
+106,QUALMGT,Quality Management,Autre coût,False,True
+107,REALSWA,Results - Forex Swap,Autre coût,False,True
+108,RECINSCL,Recovery Insurance Claim,Autre coût,False,True
+109,SHIFTING,Shifting costs,Autre coût,False,True
+110,SHORTAGE,Shortage,Autre coût,False,True
+111,STEVEDOR,Stevedoring,Autre coût,False,True
+112,STORAGE,Storage,Autre coût,False,True
+113,SURVEY,Surveyor,Contrôle qualité,False,True
+114,SURVEYUP,Upcountry cost for Surveyor,Contrôle qualité,False,True
+115,TAGS,Tags Cost,Autre coût,False,True
+116,TALLYF,Tally Fee,Contrôle qualité,False,True
+117,TRSPOTH,Transportation other than railway,Autre coût,False,True
+118,UNLOAD,Unloading charges,Autre coût,False,True
+119,WPDEST,Winter Protocol Costs Destination,Autre coût,False,True
+120,WPORIG,Winter Protocol Costs Origin,Autre coût,False,True
+121,WTADJ,Weight gain/loss,Autre coût,False,True
+122,OVERINS,Overage insurance premium,Autre coût,False,True
+123,PHYTOCO,Phyto analysis charges,Contrôle qualité,False,True
+124,PUMPOVER,Pumpover costs,Autre coût,False,True
+125,NETSTF,Paper Trade STF,Autre coût,False,True
+126,INSSURV,Insurance Surveyor,Autre coût,False,True
+127,LIGHT,Lightening cost,Autre coût,False,True
+128,INCOTH,Income Other,Autre coût,False,True
+129,DIFFSALREC,Price difference on sales received,Autre coût,False,True
+130,DIFFSALPAY,Price difference on sales paid,Autre coût,False,True
+131,DIFFPURREC,Price difference on purchases received,Autre coût,False,True
+132,DIFFPURPAY,Price difference on purchases paid,Autre coût,False,True
+133,BUNKER,Bunker hedge,Carburant,False,True
+136,FREIGHTDUM,Dummy freight for FOB Equiv,Autre coût,False,True
+139,MTMVAR,MTM - Open - Cash - Sales,Hors coûts,False,False
+144,CUSTOTH,Custom Other Charges,Autre coût,False,True
+145,PMAJO,Majoration Purchase,Autre coût,False,True
+146,TRSPTRUK,Truck,Autre coût,False,True
+147,TRUCKLOA,Truck Loading charges,Autre coût,False,True
+148,TRUCKUNL,Truck Unloading charges,Autre coût,False,True
+149,VAT,Vat,Autre coût,False,True
+150,RATETAX,Rates and Taxes others,Autre coût,False,True
+151,PRCEXO,Purchase Goods 0% UEMOA,Autre coût,False,True
+152,PRCGROU,Purchase Goods Group Hors UEMOA,Autre coût,False,True
+153,INCEXP,Income - Sales UEMOA Export,Autre coût,False,True
+154,INCHEXP,Income - Sales hors UEMOA Non Taxable,Autre coût,False,True
+159,DESLO,Despatch at Loading Owners,Autre coût,False,True
+160,DESDO,Despatch at Discharge Owners,Autre coût,False,True
+161,DEMLO,Demurrage at Loading Owners,Surestaries,False,True
+162,DEMDO,Demurrage at Discharge Owners,Surestaries,False,True
+163,LOADISC,Load Rate Discount,Autre coût,False,True
+164,VARMAG,Variation margin,Autre coût,False,True
+165,MTMFUT,MTM Open Futures,Hors coûts,False,False
+166,REALFUT,Results - Realized Futures,Autre coût,False,True
+167,COMMFUT,Commission Futures,Autre coût,False,True
+168,DEMBAR,Barge Demmurage,Surestaries,False,True
+171,DISCINT,Discount fees on client Trades,Autre coût,False,True
+172,PORTSPREAD,Cost for Port Spread,Autre coût,False,True
+173,INSCUSTO,Insurance fees on Import Goods,Autre coût,False,True
+178,OPTPREM,Option Premium Paid/Received,Autre coût,False,True
+179,INTPNT,Late Payment Int Penalty,Autre coût,False,True
+180,INSCRED,Insurance Credit,Autre coût,False,True
+181,WEIGHT,Weighment charges,Autre coût,False,True
+182,PORTIN,Port Inloading fee,Autre coût,False,True
+183,TRIM,Trimming charges,Autre coût,False,True
+184,HEAP,Heaping charges,Autre coût,False,True
+185,FREIBOFF,Freight Back-Off,Autre coût,False,True
+186,REALOPT,Results - Realized - Options,Autre coût,False,True
+189,PRICDIF,Price Differences,Autre coût,False,True
+190,PRCSTRI,Purchase - goods - string,Autre coût,False,True
+191,PRCOPER,Performance operation purchase,Autre coût,False,True
+192,PRCLOAN,Swap purchase - Loan purchase,Autre coût,False,True
+193,PRCCIRC,Purchase - goods - circle,Autre coût,False,True
+194,INTFIN,Interest of financing,Autre coût,False,True
+195,INFRAMA,Inframar,Autre coût,False,True
+196,INCSTRI,Income - Goods - string,Autre coût,False,True
+197,INCLOAN,Swap sale - Loan sale,Autre coût,False,True
+198,INCCIRC,Income - Goods - circle,Autre coût,False,True
+199,FREIWAS,Freight Wash Out,Autre coût,False,True
+202,DETDIS,Detention in dispute,Autre coût,False,True
+203,CFCHRGS,Cost and Freight Charges,Autre coût,False,True
+204,TRANSIT,Circle/String Transit account,Hors coûts,False,False
+205,SURVEDI,Surveyor at Discharge,Contrôle qualité,False,True
+206,QUALAD3,Third Analysis,Autre coût,False,True
+207,FUMIDIS,Fumigation Disposal,Fumigation,False,True
+210,OVERTIME,Overtime,Autre coût,False,True
+211,INTLR,Interests Late Release of Documents,Autre coût,False,True
+221,TRSPBAR,Transport Barges,Autre coût,False,True
+222,PERBOND,Perfomance bond,Autre coût,False,True
+223,MTMOPT,MTM Open Option,Hors coûts,False,False
+224,INSUBARG,Insurance Barges,Autre coût,False,True
+225,DEVFEE,Upfront Development cost,Autre coût,False,True
+226,GSTIMPO,GST Importation Goods,Autre coût,False,True
+234,FUMIBARG,Fumigation Barges,Fumigation,False,True
+239,CSOTHRS,Rebate & Settlement - Other than Quality,Autre coût,False,True
+242,ELEVATIO,Elevation Fee,Autre coût,False,True
+243,GSMNOSTF,GSM Fees-STF,Autre coût,False,True
+244,SUPERLOD,Supervision,Autre coût,False,True
+245,GSMFEST,GSM Fees,Autre coût,False,True
+246,DOCKAGE,Dockage,Autre coût,False,True
+247,FORWARD,Forwarding,Autre coût,False,True
+248,FUMIGATC,Fumigation expenses,Fumigation,False,True
+252,BIDBOND,Costing - Others Costs of Inventories,Autre coût,False,True
+253,DEPDRV,Dep. on derivatives - counterparty risk,Autre coût,False,True
+254,DEPRSTO,Depreciation of Stock,Autre coût,False,True
+255,FLAGPRE,Penalty to Pay(Vessel with some Flags),Autre coût,False,True
+256,SHRINK,Shrink,Autre coût,False,True
+257,SHUNTING,Railway car fees,Autre coût,False,True
+258,SMAJO,Sale - Monthly Majoration,Autre coût,False,True
+259,SUBSIDOP,Operating subsidy,Autre coût,False,True
+260,DELEGAT,Delegation,Autre coût,False,True
+266,DETENCU,Detention Charges,Autre coût,False,True
+267,TRSPRAIL,Transport Rail,Autre coût,False,True
+268,FOBPORT,Port Fee Import,Autre coût,False,True
+269,INTERES2,Net interests on WCU,Autre coût,False,True
+270,INTERNAL,Internal S/P,Hors coûts,False,False
+271,SWAP,Loan of goods,Autre coût,False,True
+272,INCSTGO,Income - goods String by Pass,Autre coût,False,True
+273,PRCSTGO,Purchase - Goods - String by pass,Autre coût,False,True
+274,ANALYWTB,Analysis Charges,Autre coût,False,True
+275,HANDLWTB,Handling charges WTB,Autre coût,False,True
+276,CHEMCAT,Chemicals - Catalyst,Autre coût,False,True
+277,CHEMMET,Chemicals - Methanol,Autre coût,False,True
+278,DISPEN,Penalty slow discharge,Surestaries,False,True
+279,ENERGTAX,Energy Tax,Autre coût,False,True
+280,INTPURC,Internal Purchase,Hors coûts,False,False
+281,INTSALE,Internal Sales,Hors coûts,False,False
+282,QUAY,Quay dues,Autre coût,False,True
+283,TANKS,Tank charges,Autre coût,False,True
+284,TOLLING,Tolling Fees,Autre coût,False,True
+288,WHTWLC,Withholding tax using local LC,Autre coût,False,True
+289,WHTNOLC,WHT  if no local LC,Autre coût,False,True
+290,ADVIT,Advance Income Tax (AIT),Autre coût,False,True
+291,HANDLWTB2,Handling charges 19%,Autre coût,False,True
+292,CLAIMS,Franchise weight claim cost,Autre coût,False,True
+293,BFREIGHT,Freight Blanking,Autre coût,False,True
+294,SUPERCAR,Super Cargo Service,Autre coût,False,True
+295,INSAXIS,Axis Insurance,Autre coût,False,True
+296,UNWINDF,Structured Option Bank Settlement,Autre coût,False,True
+300,PRCLVAT,Purchase Goods UEMOA,Autre coût,False,True
+301,PRCHORR,Purchase Goods Hors UEMOA,Autre coût,False,True
+302,INCCRET,Sale Goods taxable UEMOA,Autre coût,False,True
+303,VATDOU,VAT Douane,Autre coût,False,True
+304,VATPUR2,VAT WHT Purchase 2%,Autre coût,False,True
+305,IMPPER,Import Permit APD,Autre coût,False,True
+307,PACKAGING,Packaging Costs,Emballage,False,True
+308,STANDARD,Standardization,Autre coût,False,True
+309,SST,Sales and Service Tax,Autre coût,False,True
+315,LEVYADD,Levy Additional,Autre coût,False,True
+316,LEVYCON,Levy Contractual,Autre coût,False,True
+317,LEVYMAR,Levy Market,Autre coût,False,True
+319,ETAXADD,Export Tax Additional,Autre coût,False,True
+320,ETAXCONT,Export Tax Contractual,Autre coût,False,True
+321,ETAXMARK,Export Tax Market,Autre coût,False,True
+322,PNLALLOC,PnL Reallocation,Autre coût,False,True
+323,SPRDADJ,Spread Adjustment,Autre coût,False,True
+324,CUSTIMT,Costing - Customs & tax - Import taxable,Autre coût,False,True
+325,TRSPTRUKV,Truk plus VAT,Autre coût,False,True
+326,DEPINVTDG,Inventories Depreciation,Autre coût,False,True
+327,BFREIGHT3P,Freight Blanking with 3rd Parties,Autre coût,False,True
+328,CHECKOFF,CHECKOFF,Autre coût,False,True
+329,FUMIREM,Fumigant Removal,Fumigation,False,True
+330,INFEST,Infestation penalty,Fumigation,False,True
+331,INSREDSEA,Insurance Red Sea,Autre coût,False,True
+332,SAMPLING,Sampling Cost,Contrôle qualité,False,True
+333,SUSTAINPRE,Sustainability Premium,Durabilité,False,True
+334,MARKET,Market Structure,Autre coût,False,True
+335,INSURANCE,Insurance,Autre coût,False,True
+336,EXPORT,Export Charge,Autre coût,False,True
+337,EXWFCA,Ex-Works to Free Carrier,Autre coût,False,True
+338,CIFDAT,CIF to DAT/FCA/EWH,Autre coût,False,True
+339,SUSTAINEXP,Sustainability Expenses,Durabilité,False,True
+340,SUSTAINFEE,Sustainability Fees,Durabilité,False,True
+341,LOAD0VAT,Loading charges 0 VAT,Autre coût,False,True
+342,ORBIAN,Orbian Fees,Autre coût,False,True
+343,PURPRE,Purchase Premium,Prime,False,True
+344,SALEPRE,Premium on Sales,Autre coût,False,True
+345,BACKHAUL,BackHaul freight,Fret,False,True
+346,DIVFRT,Diversion freight,Fret,False,True
+347,DELOUTSTO,Delivery Receipt - Storage Cost,Autre coût,False,True
+348,DELOUTOTH,Delivery receipt - Other costs,Autre coût,False,True
+349,STOROTH,LEASED WAREHOUSE - OTHER COSTS,Autre coût,False,True
+350,CTRFEE,Contract Fee,Autre coût,False,True
+351,LATECHRG,Late Charge,Autre coût,False,True
+352,RAILSTOR,Rail Car Storage,Autre coût,False,True
+353,RAILCLEAN,railCar Cleaning,Autre coût,False,True
+354,TRUCKSALE,Truck Sales,Autre coût,False,True
+355,HANDFEESAL,Handling charges - Sales,Autre coût,False,True
+356,QUALMEAL,Meal quality adjustements,Autre coût,False,True
+357,BOTRSPTRUK,Freight via Railway,Autre coût,False,True
+358,DPCOST,Differed Price Cost,Autre coût,False,True
+359,QUALNOPL,Quality Adjustement not in P&L,Autre coût,False,True
+360,CUSTEXPT,Export Tax - taxable,Autre coût,False,True
+361,FSRAIL,Fuel Surcharge - Rail MOT,Carburant,False,True
+362,FSTRUCK,Fuel Surcharge - Truck MOT,Carburant,False,True
+363,FSOTHER,Fuel Surcharge - Other MOT,Carburant,False,True
+364,LEASERAIL,Railcar Sublease,Autre coût,False,True
+365,TARIFF,Tariff - Import Tax,Autre coût,False,True
+366,ELEVCHRG,Elevation Charges,Autre coût,False,True
+367,DRAWBACK,Custom Tax Drawback,Autre coût,False,True
+368,BLENDTAX,Blend Tax Credit,Autre coût,False,True
+369,WIPINV,Work-In-Progress Inventory,Autre coût,False,True
+370,45ZTAX,45Z Tax Credit,Autre coût,False,True
+371,PROFITSHR,Profit Share,Autre coût,False,True
+372,RAILRENT,Leased Railcar Rent,Autre coût,False,True
+373,COMFUTM,Commission Changes on Futures,Autre coût,False,True
+374,RAILREPS,Leased Railcar Repairs,Autre coût,False,True
+375,RAILMGMT,Leased Railcar Management Fees,Autre coût,False,True
+376,RAILMILE,Leased Railcar Mileage,Autre coût,False,True
+377,RAILINS,Leased Railcar Insurance,Autre coût,False,True
+378,SST5,Purchase SST 5% for trading - Local,Autre coût,False,True
+379,ESCTUGS,Escort Tugs Cost,Autre coût,False,True
+380,DROPFEE,Drop Fee,Autre coût,False,True
+381,STOCKINS,Stock Insurance,Autre coût,False,True
+382,OPERATI,Fobbings Operation,Autre coût,False,True
+383,PORTCOST,Fobbings Port Cost,Autre coût,False,True
+384,EXECUTI,Fobbings Execution,Autre coût,False,True
+385,LOGISTC,Fobbings Logistic,Autre coût,False,True
+386,ROUNDSALES,Rounding on Sales Invoice,Autre coût,False,True
+387,ROUNDPURC,Rounding on Purchase,Autre coût,False,True
+388,SPRICDIF,Sales Price Difference,Autre coût,False,True
+389,DEDUCTION,Price equalization - production surplus.,Autre coût,False,True
+390,POSTAGE,Postal Cost charged to the Counterparty.,Autre coût,False,True
+391,SORTING,Drying the goods.,Autre coût,False,True
+392,AGRIFUND,Cereal Grains&Products Promotion Fund,Autre coût,False,True
+393,EXTFEESAL,Contract Extension Fee Sales,Autre coût,False,True
+394,AUTHORFEE,Authority Fee,Autre coût,False,True
+395,PELLETIZIN,Cost for Husk Pellet created in Plant,Autre coût,False,True
+396,TRANSSHIP,Moving goods between Sub-Location,Autre coût,False,True
+397,REFINING,Refinery Fee,Autre coût,False,True
+398,STORPREM,Storage Premium,Prime,False,True
+399,DISCHGCOST,Discharging costs,Autre coût,False,True
+400,CNCLFRGHT,Cancel Freight,Autre coût,False,True
+401,RAILTRACK,Rail Track Rent,Autre coût,False,True
+402,SECURCOST,Security services,Autre coût,False,True
+403,INSARABSEA,Insurance Arab Sea,Autre coût,False,True
+405,WEIGHT2,Weighment at ports - 0%,Autre coût,False,True
+406,TRSPTRUCK2,International Truck - 0%,Autre coût,False,True
+407,TRSPRAIL2,International Transport Rail - 0%,Autre coût,False,True
+408,TRSPBAR2,Intenational Transport Barges - 0%,Autre coût,False,True
+409,S_WTADJ,Weight gain/loss,Autre coût,True,True
+410,S_STORAGE,Storage,Autre coût,True,True
+411,S_QUALADJ,Quality Adjustment,Autre coût,True,True
+412,S_PENALTY,Penalty,Autre coût,True,True
+413,S_DEMURDIS,Demurrage,Surestaries,True,True
+414,S_COMMBROK,Brokerage,Autre coût,True,True
+415,S_ANALYSIS,Analysis Charges,Autre coût,True,True
+416,STRSPTRUK2,International Truck - 0%,Autre coût,False,True
+417,STRSPTRUCK,Truck,Autre coût,False,True
+419,LOADCHRG2,Loading charges 0 VAT,Autre coût,False,True
+421,FUMIGATI2,Fumigation at ports - 0%,Fumigation,False,True
+422,S_FUMIGATI,Sale_Fumigation,Fumigation,True,True
+423,S_PELLETIZ,Sale_Cost Husk Pellet created in Plant,Autre coût,True,True
+424,S_CARRYING,Sale_Carrying charges,Autre coût,True,True
+425,S_SURVEY,Sale_Surveyor,Autre coût,True,True
+426,S_INTEREST,Sale_Net interest (LOI),Autre coût,True,True
+427,S_INSUR,Sale_Insurance,Autre coût,True,True
+428,S_RAILTRCK,Sale_Rail Track Rent,Autre coût,True,True
+429,S_SCRCOST,Sale_Security services,Autre coût,True,True
+430,S_TOLLING,Sale_Tolling Fees,Autre coût,True,True
+431,TRANSFER,Warehouse transfer costs,Autre coût,False,True
+432,REINVOICE,Other trade costs to be recharged,Autre coût,False,True
+433,NONEXECWO,Non Execution Penalties write-off,Autre coût,False,True
+434,NONEXEC,Non Execution Penalties,Autre coût,False,True
+435,FILLING,Bulk to pack material filling,Emballage,False,True
+436,TOLLINGC,Tolling Fees (Calculation),Autre coût,False,True
+437,LASTRAILM,Last Mile Rail,Autre coût,False,True
+438,S_NONEXEC,Non-exec penalties to be recieved,Autre coût,True,True
+439,BADDEBRVUN,Bad debts - reversal unused,Autre coût,False,True
+440,BADDEBREVU,Bad debts - reversal used,Autre coût,False,True
+441,WHARFAGE,Wharfage,Autre coût,False,True
+442,SWAPR,Swap Payable / Receivable,Autre coût,False,True
+443,RECEIVAL,Receival / Intake Fees,Autre coût,False,True
+444,MULTIGRADE,Premium/discount for Multigrade Con,Prime,False,True
+445,BLENDFEE,Blending Fees,Autre coût,False,True
+446,CHECKOFFCN,Checkoff for Corn,Autre coût,False,True
+447,CHKOFFREV,CHECKOFF REVERSAL,Autre coût,False,True

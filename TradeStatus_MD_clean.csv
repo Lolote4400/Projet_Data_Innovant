@@ -1,0 +1,8 @@
+ContractStatusCode,Name,Ordre,StatutFR,AGarder
+0,Unapproved,1,Non approuvé,False
+1,Approved,2,Approuvé,True
+4,To be Invoiced,3,À facturer,True
+3,Partially Invoiced,4,Partiellement facturé,True
+2,Invoiced,5,Facturé,True
+5,Closed,6,Clôturé,True
+10,Unknown,7,Inconnu,False

@@ -1,0 +1,3 @@
+PricingMethodId,Name,MethodeFR,PrixFiable
+2,Basis,Prix à fixer (Basis),False
+1,Priced,Prix fixe,True

@@ -1,0 +1,6 @@
+PeriodTypeId,PeriodTypeCode,Description,PeriodeFR,Spot
+1,A,Arrival,Arrivée,False
+2,D,Delivery,Livraison,False
+3,P,Prompt,Court terme (Prompt),False
+4,S,Shipment,Chargement,False
+5,I,Spot,Spot,True
